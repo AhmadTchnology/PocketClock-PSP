@@ -1,0 +1,15 @@
+name: build
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sSL https://github.com/pspdev/pspdev/releases/latest/download/pspdev-ubuntu-latest-x86_64.tar.gz | tar xz -C "$HOME"
+          export PSPDEV="$HOME/pspdev"
+          PATH="$PATH:$PSPDEV/bin" ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PocketClock
+          path: release/

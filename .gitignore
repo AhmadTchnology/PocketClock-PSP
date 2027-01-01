@@ -1,0 +1,7 @@
+*.o
+*.elf
+*.prx
+*.PBP
+PARAM.SFO
+exports.c
+!release/**
