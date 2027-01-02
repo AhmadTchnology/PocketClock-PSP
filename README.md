@@ -4,6 +4,12 @@ A clock screensaver plugin for the PSP home menu (XMB), with a settings app.
 
 > **Experimental.** The plugin patches system functions and can freeze your PSP. Read *Recovery* before installing.
 
+![PocketClock preview](preview.png)
+
+## Download
+- Plugin: [![Get it on PSPStore](https://pspstore.baboonlabs.io/badge.svg)](https://pspstore.baboonlabs.io/app/pocketclock)
+- Settings app: [![Get it on PSPStore](https://pspstore.baboonlabs.io/badge.svg)](https://pspstore.baboonlabs.io/app/pocketclock-settings)
+
 ## Features
 - Flip, digital and analog designs
 - 4 background themes and 7 accent colors
