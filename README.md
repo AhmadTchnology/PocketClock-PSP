@@ -10,6 +10,7 @@ A clock screensaver plugin for the PSP home menu (XMB), with a settings app.
 - 12/24-hour time, seconds, date
 - Battery percentage
 - File name of the last opened song or video
+- 4 clock fonts and 4 date fonts (new in 1.1.0, not yet tested on hardware)
 - Starts when idle, or by a button hold
 - Settings app with live preview
 
@@ -94,3 +95,5 @@ Written with the help of Claude (AI). The look was inspired by flip clocks such 
 
 ## License
 MIT, see `LICENSE`.
+
+Fonts: Anton and Bebas Neue (SIL OFL 1.1), DejaVu (DejaVu Fonts License).

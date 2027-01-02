@@ -1,6 +1,6 @@
 TARGET = pocketclock
 OBJS = main.o
-CFLAGS = -O2 -G0 -Wall -fno-math-errno -fno-builtin-printf
+CFLAGS = -I../common -O2 -G0 -Wall -fno-math-errno -fno-builtin-printf
 BUILD_PRX = 1
 PRX_EXPORTS = exports.exp
 USE_KERNEL_LIBC = 1
